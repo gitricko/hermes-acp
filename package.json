@@ -187,7 +187,11 @@
         "hermes.contextAttachVisibility": {
           "type": "string",
           "default": "onNewSession",
-          "enum": ["onNewSession", "always", "never"],
+          "enum": [
+            "onNewSession",
+            "always",
+            "never"
+          ],
           "enumDescriptions": [
             "%configuration.hermes.contextAttachVisibility.onNewSession.description%",
             "%configuration.hermes.contextAttachVisibility.always.description%",
@@ -203,10 +207,17 @@
           "items": {
             "type": "object",
             "properties": {
-              "id": { "type": "string" },
-              "name": { "type": "string" }
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              }
             },
-            "required": ["id", "name"]
+            "required": [
+              "id",
+              "name"
+            ]
           }
         },
         "hermes.defaultModel": {
@@ -222,12 +233,22 @@
           "items": {
             "type": "object",
             "properties": {
-              "name": { "type": "string" },
-              "path": { "type": "string" },
-              "profile": { "type": "string" },
-              "cwd": { "type": "string" }
+              "name": {
+                "type": "string"
+              },
+              "path": {
+                "type": "string"
+              },
+              "profile": {
+                "type": "string"
+              },
+              "cwd": {
+                "type": "string"
+              }
             },
-            "required": ["name"]
+            "required": [
+              "name"
+            ]
           }
         }
       }
@@ -245,6 +266,7 @@
     "@types/node": "^26.0.0",
     "@types/vscode": "^1.85.0",
     "@vscode/test-electron": "^3.0.0",
+    "@vscode/vsce": "^3.9.2",
     "mocha": "^11.7.6",
     "typescript": "^5.4.0"
   },
